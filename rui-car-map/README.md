@@ -8,7 +8,7 @@ Next.js 15, TypeScript, Supabase (Auth/Postgres/Storage), MapLibre GL + OpenStre
 ## Local setup
 1. `cd rui-car-map && npm install`
 2. Copy `.env.example` to `.env.local` and fill in the Supabase project URL and anon key.
-3. Apply `supabase/migrations/0001_initial.sql` in the Supabase SQL Editor.
+3. Apply migrations in order in the Supabase SQL Editor: `supabase/migrations/0001_initial.sql`, then `supabase/migrations/0002_location_privacy.sql`.
 4. Create a public Storage bucket named `post-images` (upload policies are in the migration).
 5. `npm run dev`
 
