@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'rui-car-map/**'
+      - '.github/workflows/rui-car-map.yml'
   pull_request:
     paths:
       - 'rui-car-map/**'
